@@ -1,0 +1,74 @@
+   1  git --versiopn
+    2  git init
+    3  cd /documents
+    4  git init
+    5  git status
+    6  mkdir /new
+    7  sudo mkdir new
+    8  mkdir new
+    9  cd new
+   10  touch file.txt
+   11  cat > file.txt
+   12  cat file.txt
+   13  echo "This is Git and Gitbash" > file.txt
+   14  cat file.txt
+   15  git status
+   16  git status
+   17  git add file.txt
+   18  ls
+   19  git rm --cached file.txt
+   20  git status
+   21  git add file.txt
+   22  ls
+   23  git status
+   24  git commit -m "added files to tracked" file.txt
+   25  git status
+   26  git commit -m "added files to tracked"
+   27  git config --global user.name "Pratiksha Shinde"
+   28  git config --global user.name "Pratiksha Shinde"
+   29  git config --global user.email "PratikshaShinde2299@gmail.com"
+   30  git commit -m "added files to tracked"
+   31  rm file.xt
+   32  ls
+   33  git rm --cached file.txt
+   34  git status
+   35  git restore file.txt
+   36  git restore --staged file.txt
+   37  git status
+   38  ls
+   39  pwd
+   40  ls -la
+   41  ls -l
+   42  cd ~/new
+   43  git init
+   44  cd ..
+   45  cd new
+   46  git status
+   47  git restore --staged file.txt
+   48  git add .
+   49  git add.
+   50  git add file.txt
+   51  git stayus
+   52  git status
+   53  git commit -m "new commit after de;eting"
+   54  git commit -m "new commit after deleting"
+   55  git restore --staged file.txt
+   56  git sttaus
+   57  git staus
+   58  git status
+   59  clear
+   60  echo "today" > gitu.txt
+   61  ls
+   62  git add gitu.txt
+   63  git status
+   64  git rm gitu.txt
+   65  git rm --cached gitu.txt
+   66  git status
+   67  git add .
+   68  git status
+   69  git commit -m "first commit"
+   70  git rm --cached gitu.txt
+   71  git status
+   72  git restore --staged gitu.txt
+   73  git status
+   74  history
